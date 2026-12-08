@@ -244,7 +244,7 @@ Please ensure your app fits the WinUI 3 category and provide a brief description
 
 ## 🆕 Newly Added Apps!
 
-Last 80 apps that were recently added to list!
+Last 82 apps that were recently added to list!
 
 - `WDM` `WDA` [AF Media Bar](https://github.com/Fervent-Tempo/AF-Media-Bar) <sup>`FOSS`</sup>
 - `WDM` [AMWin-RichPresence](https://github.com/PKBeam/AMWin-RP) <sup>`FOSS`</sup>
@@ -262,6 +262,7 @@ Last 80 apps that were recently added to list!
 - `WDM` [Clipboard Inspector](https://github.com/TheJoeFin/clipboard-inspector) <sup>`FOSS`</sup>
 - `WDM` [Clipboard Next](https://github.com/jamesmontemagno/clipboard-next) <sup>`FOSS`</sup>
 - `WDA` [Clippy](https://github.com/FireCubeStudios/Clippy) <sup>`FOSS`</sup>
+- `WDM` `WDA` [Cloudfluent One](https://github.com/CloudfluentOne/CloudfluentOne) <sup>`FOSS`</sup>
 - `WDM` `WDA` [CompactGUI](https://github.com/IridiumIO/CompactGUI) <sup>`FOSS`</sup>
 - `WD` [CompInfo](https://github.com/OceanCyanTech/CompInfo) <sup>`FOSS`</sup>
 - `WDM` [Context Menu Manager Plus](https://github.com/PLFJY/ContextMenuMgr) <sup>`FOSS`</sup>
@@ -311,6 +312,7 @@ Last 80 apps that were recently added to list!
 - `WD` [Stack Solver](https://github.com/VladM7/Stack-Solver) <sup>`FOSS`</sup>
 - `WD` [Stress Relief Coloring Book](https://github.com/uponatime2019/NewColoringbook) <sup>`FOSS`</sup>
 - `WD` [Super Media Suites](https://github.com/uponatime2019/SuperMediaSuites) <sup>`FOSS`</sup>
+- `WDM` [Tailscale](https://tailscale.com/download/windows)
 - `WDM` [ThreeFingerDragOnWindows](https://github.com/ClementGre/ThreeFingerDragOnWindows) <sup>`FOSS`</sup>
 - `WD` [TiviIPTVPlayer](https://github.com/uponatime2019/TiviIPTVPlayer) <sup>`FOSS`</sup>
 - `WDM` [UFCase](https://github.com/seven-mile/UFCase) <sup>`FOSS`</sup>
@@ -1183,7 +1185,9 @@ Last 80 apps that were recently added to list!
 ### VPN
 
 - `WD` [Atoll VPN](https://github.com/kaoshipaws/atollvpn)
+- `WDM` `WDA` [Cloudfluent One](https://github.com/CloudfluentOne/CloudfluentOne) <sup>`FOSS`</sup>
 - `WD` [Proton VPN](https://github.com/ProtonVPN/win-app) <sup>`FOSS`</sup>
+- `WDM` [Tailscale](https://tailscale.com/download/windows)
 - `WDM` [Tailscale Client](https://github.com/uwu/tailscale-client) <sup>`FOSS`</sup>
 
 ### Other
