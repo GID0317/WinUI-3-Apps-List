@@ -1074,7 +1074,7 @@
   logo: "https://raw.githubusercontent.com/lomirus/flux-reader/refs/heads/main/assets/brand/fluxreader-icon-unread.ico"
 - name: "FlyPhotos"
   link: "https://apps.microsoft.com/detail/9pmsk128v1qt"
-  logo: "https://raw.githubusercontent.com/riyasy/FlyPhotos/main/Src/FlyPhotos/Assets/StoreLogo.scale-400.png"
+  logo: "https://raw.githubusercontent.com/riyasy/FlyPhotos/main/Src/FlyPhotos/Assets/app-icon.ico"
 - name: "FlyTorrent"
   link: "https://apps.microsoft.com/detail/9n1zz68cq350"
   logo: "https://store-images.s-microsoft.com/image/apps.38465.13966280847542341.77c42b57-4f65-4933-b8c4-01b7ef5b847f.8254abcd-b78e-4b24-a968-8bdedb4aae74?h=210"
