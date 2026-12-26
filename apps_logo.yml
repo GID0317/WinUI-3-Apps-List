@@ -1932,7 +1932,7 @@
   logo: "https://raw.githubusercontent.com/yunusemreyl/omen-space-windows/refs/heads/main/OmenSpace.App/Assets/StoreLogo.png"
 - name: "OmenXHub"
   link: "https://github.com/MasonDye/OmenXHub"
-  logo: "https://raw.githubusercontent.com/MasonDye/OmenXHub/main/LibreHardwareMonitor-pawnio-squashed/LibreHardwareMonitor/Resources/Web/css/custom-theme/images/ui-icons_cd0a0a_256x240.png"
+  logo: "https://raw.githubusercontent.com/MasonDye/OmenXHub/main/assets/logo.png"
 - name: "OmniConsole"
   link: "https://github.com/8bit2qubit/OmniConsole"
   logo: "https://raw.githubusercontent.com/8bit2qubit/OmniConsole/refs/heads/main/OmniConsole/Assets/StoreLogo.png"
