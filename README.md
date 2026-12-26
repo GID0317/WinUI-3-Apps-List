@@ -258,7 +258,7 @@ Last 44 apps that were recently added to list!
 - `WDM` `WDA` [Easydict](https://github.com/xiaocang/easydict_win32) <sup>`FOSS`</sup>
 - `WDM` [FluentSetup](https://github.com/TIANLI0/FluentSetup) <sup>`FOSS`</sup>
 - `WDM` [FluentTweaker](https://github.com/builtbybel/FluentTweaker)
-- `WDM` `WDA` [FlyPhotos](https://apps.microsoft.com/detail/9pmsk128v1qt)
+- `WDM` `WDA` [FlyPhotos](https://github.com/riyasy/FlyPhotos) <sup>`FOSS`</sup>
 - `WDM` [FocusHaze](https://github.com/pietruh00s/FocusHaze) <sup>`FOSS`</sup>
 - `WDM` [GuanLan](https://github.com/48645970/guanlan) <sup>`FOSS`</sup>
 - `WDM` [HDREZKA](https://github.com/eddinwork/HDREZKA) <sup>`FOSS`</sup>
@@ -708,7 +708,7 @@ Last 44 apps that were recently added to list!
 
 #### Viewers
 
-- `WDM` `WDA` [FlyPhotos](https://apps.microsoft.com/detail/9pmsk128v1qt)
+- `WDM` `WDA` [FlyPhotos](https://github.com/riyasy/FlyPhotos) <sup>`FOSS`</sup>
 - `WDM` [Image Viewer](https://github.com/dragonofmercy/image-viewer) <sup>`FOSS`</sup>
 - `WDM` [Luma HDR Photo Viewer](https://github.com/lueluelue12138/luma-hdr-photo-viewer) <sup>`FOSS`</sup>
 - `WDM` [Piktosaur](https://github.com/Bloomca/Piktosaur) <sup>`FOSS`</sup>
